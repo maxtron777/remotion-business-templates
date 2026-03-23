@@ -1,0 +1,22 @@
+{
+  "name": "remotion-business-templates",
+  "version": "1.0.0",
+  "description": "Production-ready Remotion video templates for agencies and businesses — testimonials, property listings, social ads, branded explainers",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "preview": "remotion preview"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0"
+  }
+}

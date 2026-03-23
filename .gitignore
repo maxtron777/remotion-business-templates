@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+.env
+.env.local
+.env.production
+*.mp4
+*.webm
+*.gif
+.DS_Store
+Thumbs.db
+*.log
